@@ -1,0 +1,2 @@
+# images
+ placement traing  purpose
